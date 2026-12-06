@@ -140,7 +140,7 @@ export default function SeoSection() {
               OKLCH for modern CSS
             </h3>
             <p className="text-xs font-mono font-semibold text-[#1F8C7F]">
-              oklch(0.54 0.24 276.6)
+              oklch(0.53 0.25 278.4)
             </p>
             <p className="text-xs sm:text-sm text-[#4F4E55] leading-relaxed">
               Perceptually uniform CSS Color 4 notation for Tailwind v4 and modern design systems with predictable lightness steps.
